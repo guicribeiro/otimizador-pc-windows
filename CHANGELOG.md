@@ -10,6 +10,7 @@
 - Mostra erros do botão de desfazer em uma mensagem legível.
 - Atualiza o README com uso portátil, privacidade, suporte do Windows 10 e estado alfa.
 - Escolhe a licença MIT para o código original deste projeto.
+- Publica o código-fonte como alfa pública sem Release instalável.
 - Corrige o caminho dos resultados de inventário e remove definições duplicadas que se sobrepunham.
 - Atualiza o botão Desfazer ao selecionar uma sessão diferente.
 - Salva scripts PowerShell em UTF-8 com BOM para manter acentos no Windows PowerShell 5.1.
