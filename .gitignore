@@ -1,0 +1,8 @@
+*.tmp
+*.bak
+*.log
+*.csv
+*.zip
+*.sha256
+release/
+test-output/
