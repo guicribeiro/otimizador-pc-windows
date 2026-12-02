@@ -3,7 +3,7 @@
 Aplicativo portátil em PowerShell para diagnosticar o computador e revisar ajustes reversíveis voltados a jogos e ao uso diário no Windows 10 e 11.
 
 **Versão:** 0.1.1-alpha  
-**Estado:** versão alfa local, em validação. Ainda não há Release pública no GitHub.
+**Estado:** pré-lançamento alfa público como código-fonte. Ainda não há Release executável; os testes de recuperação em VMs Windows 10/11 estão pendentes.
 
 ## Iniciar
 
@@ -47,9 +47,11 @@ Não desative o Defender, o firewall, as atualizações, VBS/HVCI, Secure Boot, 
 
 ## Instalação e atualização
 
-Esta versão é portátil: não cria serviço, tarefa agendada ou entrada de inicialização. No momento, use a pasta local ou o ZIP fornecido diretamente. Ainda não existe comando público de instalação por URL; não execute um comando irm/iex encontrado fora de uma Release oficial do projeto.
+Esta versão é portátil: não cria serviço, tarefa agendada ou entrada de inicialização.
 
-Quando uma Release estiver publicada, a distribuição planejada será um ZIP portátil com SHA-256 e, depois de validado, um bootstrap PowerShell versionado que baixa o pacote, verifica o hash e abre o aplicativo. Não haverá atualização silenciosa.
+Para baixar o código-fonte, abra o [repositório no GitHub](https://github.com/guicribeiro/otimizador-pc-windows), selecione **Code > Download ZIP**, extraia a pasta e abra Iniciar.bat. O comando PowerShell acima também inicia o app após a extração. Esta é uma alfa pública para revisão; ainda não há instalador, Release executável ou comando de instalação por URL.
+
+A futura Release será publicada depois dos testes de recuperação em VMs Windows 10/11. Ela incluirá um ZIP portátil e SHA-256. Um bootstrap PowerShell versionado só será adicionado após validação do download e da conferência de integridade. Não haverá atualização silenciosa.
 
 Para remover o aplicativo, feche-o e apague a pasta extraída. O histórico é separado e fica em:
 
